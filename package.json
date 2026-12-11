@@ -1,0 +1,12 @@
+{
+  "name": "currency-converter",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --hot index.html",
+    "build": "bun build ./index.html --outdir ./dist --target browser --minify",
+    "check": "tsc --noEmit",
+    "test": "bun tests/currency.test.ts"
+  },
+  "devDependencies": { "typescript": "5.9.3" }
+}

@@ -1,0 +1,23 @@
+:root {
+  color-scheme: light;
+  --app:#eedbfa; --card:#fff9fc; --field:#fbeaf6; --well:#f6ecfb;
+  --primary:#fbcde6; --ink:#705e76; --strong:rgb(140,45,100); --accent:rgb(178,77,137);
+  --edge:rgba(204,179,216,.65); --border:rgba(178,77,137,.3);
+  --shadow:0 6px 16px rgba(178,110,150,.24); --focus:0 0 0 3px rgba(178,77,137,.15);
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  background:var(--app); color:var(--ink); font-size:14px;
+  font-synthesis:none;
+}
+*{box-sizing:border-box} body{margin:0} button,input{font:inherit} button{cursor:pointer;color:var(--strong)} button:disabled{cursor:default;opacity:.5} button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:3px} [hidden]{display:none!important}
+.app{width:100%;max-width:400px;margin:auto;padding:14px;min-width:0}
+.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px} h1{font-size:21px;letter-spacing:-.03em;color:var(--strong);margin:0;font-weight:720} h2{font-size:12px;letter-spacing:.03em;margin:0 0 6px;font-weight:650} p{margin:0}
+.card{background:var(--card);border:1px solid var(--edge);border-radius:20px;box-shadow:var(--shadow)} .source{padding:10px}
+.currencies{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px} .currencies button{border:1px solid transparent;border-radius:8px;min-height:36px;background:var(--well);padding:4px 1px;font-size:12px;font-weight:650} .currencies button[aria-pressed=true]{background:var(--primary);border-color:var(--border);box-shadow:inset 0 0 0 1px var(--border)}
+.field-label{display:flex;align-items:center;justify-content:space-between;margin:9px 0 4px;font-size:12px;font-weight:600;gap:4px} .small{border:0;background:transparent;min-height:30px;padding:2px 6px;border-radius:8px;font-size:12px}
+.amount-field{display:flex;align-items:center;gap:8px;background:var(--field);border:1px solid var(--border);border-radius:16px;padding:8px 10px;min-height:55px;color:var(--strong);font-size:24px;font-weight:650;font-variant-numeric:tabular-nums} .amount-field:focus-within{box-shadow:var(--focus);border-color:var(--accent)} .amount-field input{width:100%;min-width:0;background:transparent;color:inherit;border:0;outline:none;padding:0;letter-spacing:-.035em;font:inherit} .amount-field input:focus-visible{outline:none} .amount-field:has(input[aria-invalid=true]){border-color:var(--strong)} .amount-field input::placeholder{color:var(--ink);opacity:.7}
+.hint,.feedback{font-size:12px;line-height:1.4;margin-top:7px;overflow-wrap:anywhere} .feedback{color:var(--strong);font-weight:550}
+.direction{display:flex;align-items:center;gap:8px;margin:9px 0;color:var(--strong)} .direction::before,.direction::after{content:"";height:1px;background:var(--border);flex:1} .direction span{display:grid;place-items:center;border-radius:50%;background:var(--primary);width:26px;height:26px;font-size:18px;line-height:1}
+.results{display:grid;gap:7px}.result{display:grid;grid-template-columns:minmax(0,1fr) 36px;align-items:center;gap:6px;border-radius:14px;padding:9px 10px;box-shadow:0 3px 8px rgba(178,110,150,.14)} .result-head{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;font-size:11px;line-height:1.3}.result-code{font-size:12px;color:var(--strong);font-weight:700}.result-value{display:block;color:var(--strong);font-weight:650;font-size:21px;letter-spacing:-.025em;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;line-height:1.25;margin-top:3px}
+.icon{background:var(--well);border:1px solid var(--edge);border-radius:14px;width:36px;height:36px;display:grid;place-items:center;padding:0;flex-shrink:0}.icon svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round} .icon:hover:not(:disabled),.small:hover,.currencies button:hover{background:var(--primary)} .icon.copied{background:var(--primary)}
+footer{margin-top:12px;text-align:center;font-size:11px;line-height:1.55;overflow-wrap:anywhere} footer a{color:var(--strong);text-underline-offset:2px} #rate-status{font-weight:600} .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:250px){.app{padding:8px}.source{padding:8px}.currencies{grid-template-columns:repeat(3,minmax(0,1fr))}.result-value{font-size:19px}.result{padding:8px}.amount-field{font-size:21px}}

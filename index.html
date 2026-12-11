@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eedbfa">
+  <meta name="referrer" content="no-referrer">
+  <title>Currency converter</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./src/style.css">
+  <script type="module" src="./src/main.ts"></script>
+</head>
+<body>
+  <main class="app">
+    <header class="top"><h1>Currency</h1><button id="refresh" class="icon" type="button" title="Refresh rates" aria-label="Refresh rates"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 6M20 4v7h-7"/></svg></button></header>
+    <section aria-labelledby="from-label">
+      <h2 id="from-label">From</h2>
+      <div class="source card">
+        <div id="currencies" class="currencies" role="group" aria-label="Source currency"></div>
+        <div class="field-label"><label for="amount" id="amount-label">Japanese Yen</label><button id="clear" class="small" type="button">Clear</button></div>
+        <div class="amount-field"><span id="symbol" aria-hidden="true">¥</span><input id="amount" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="0" aria-describedby="hint feedback"></div>
+        <p id="hint" class="hint">Type or paste a price</p>
+        <p id="feedback" class="feedback" role="status" hidden></p>
+      </div>
+    </section>
+    <div class="direction" aria-hidden="true"><span>↓</span></div>
+    <section aria-labelledby="to-label"><h2 id="to-label">Converted to</h2><div id="results" class="results"></div></section>
+    <footer><p id="rate-status" role="status">Loading exchange rates…</p><p><a href="https://frankfurter.dev/" target="_blank" rel="noopener noreferrer">Frankfurter</a> · ECB reference rates</p><p>Indicative rates, excluding fees.</p></footer>
+    <div id="announcement" class="sr-only" role="status"></div>
+  </main>
+</body>
+</html>
