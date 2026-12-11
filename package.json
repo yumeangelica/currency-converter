@@ -1,9 +1,11 @@
 {
   "name": "currency-converter",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
+  "packageManager": "bun@1.4.5",
   "scripts": {
-    "dev": "bun --hot index.html",
+    "dev": "bun --hot --port=4317 index.html",
     "build": "bun build ./index.html --outdir ./dist --target browser --minify",
     "check": "tsc --noEmit",
     "test": "bun tests/currency.test.ts"
